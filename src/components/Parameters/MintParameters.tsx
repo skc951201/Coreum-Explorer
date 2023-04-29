@@ -84,7 +84,7 @@ export default function MintParameters() {
               Goal Bonded
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(params?.goalBonded) ?? ''}
+              {convertRateToPercent(params?.goalBonded)}
             </Text>
           </Box>
         </Skeleton>
@@ -94,7 +94,7 @@ export default function MintParameters() {
               Inflation Max
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(params?.inflationMax) ?? ''}
+              {convertRateToPercent(params?.inflationMax)}
             </Text>
           </Box>
         </Skeleton>
@@ -104,7 +104,7 @@ export default function MintParameters() {
               Inflation Min
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(params?.inflationMin) ?? ''}
+              {convertRateToPercent(params?.inflationMin)}
             </Text>
           </Box>
         </Skeleton>
@@ -114,7 +114,7 @@ export default function MintParameters() {
               Inflation Rate Change
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(params?.inflationRateChange) ?? ''}
+              {convertRateToPercent(params?.inflationRateChange)}
             </Text>
           </Box>
         </Skeleton>
