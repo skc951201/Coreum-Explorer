@@ -21,10 +21,10 @@ export default function MintParameters() {
   const [isLoaded, setIsLoaded] = useState(false)
   const dispatch = useDispatch()
   const tmClient = useSelector(selectTmClient)
-  const mintParams = useSelector(selectMintParams)
+  const params = useSelector(selectMintParams)
 
   useEffect(() => {
-    if (tmClient && !mintParams && !isLoaded) {
+    if (tmClient && !params && !isLoaded) {
       queryMintParams(tmClient)
         .then((response) => {
           if (response.params) {
@@ -38,10 +38,10 @@ export default function MintParameters() {
         })
     }
 
-    if (mintParams) {
+    if (params) {
       setIsLoaded(true)
     }
-  }, [tmClient, mintParams, isLoaded])
+  }, [tmClient, params, isLoaded])
 
   return (
     <Box
@@ -74,7 +74,7 @@ export default function MintParameters() {
               Blocks per Year
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {mintParams?.blocksPerYear.low.toLocaleString() ?? ''}
+              {params?.blocksPerYear.low.toLocaleString() ?? ''}
             </Text>
           </Box>
         </Skeleton>
@@ -84,7 +84,7 @@ export default function MintParameters() {
               Goal Bonded
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(mintParams?.goalBonded) ?? ''}
+              {convertRateToPercent(params?.goalBonded) ?? ''}
             </Text>
           </Box>
         </Skeleton>
@@ -94,7 +94,7 @@ export default function MintParameters() {
               Inflation Max
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(mintParams?.inflationMax) ?? ''}
+              {convertRateToPercent(params?.inflationMax) ?? ''}
             </Text>
           </Box>
         </Skeleton>
@@ -104,7 +104,7 @@ export default function MintParameters() {
               Inflation Min
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(mintParams?.inflationMin) ?? ''}
+              {convertRateToPercent(params?.inflationMin) ?? ''}
             </Text>
           </Box>
         </Skeleton>
@@ -114,7 +114,7 @@ export default function MintParameters() {
               Inflation Rate Change
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {convertRateToPercent(mintParams?.inflationRateChange) ?? ''}
+              {convertRateToPercent(params?.inflationRateChange) ?? ''}
             </Text>
           </Box>
         </Skeleton>
@@ -124,7 +124,7 @@ export default function MintParameters() {
               Mint Denom
             </Heading>
             <Text pt="2" fontSize="lg" fontWeight={'medium'}>
-              {mintParams?.mintDenom ?? ''}
+              {params?.mintDenom ?? ''}
             </Text>
           </Box>
         </Skeleton>
