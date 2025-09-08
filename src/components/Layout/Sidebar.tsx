@@ -30,7 +30,7 @@ const navigation = [
 const externalLinks = [
   {
     name: 'Github',
-    href: 'https://github.com/arifintahu/dexplorer',
+    href: 'https://github.com/skc951201',
     icon: FiGithub,
     isExternal: true,
   },

@@ -7,30 +7,8 @@
     A lightweight, real-time blockchain explorer for Cosmos SDK chains
     <br />
     <br />
-    <a href="#demo">View Demo</a>
-    ·
-    <a href="https://github.com/arifintahu/dexplorer/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/arifintahu/dexplorer/issues">Request Feature</a>
   </p>
 
-  <p align="center">
-    <a href="https://github.com/arifintahu/dexplorer/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/arifintahu/dexplorer.svg" alt="License" />
-    </a>
-    <a href="https://github.com/arifintahu/dexplorer/deployments/activity_log">
-      <img src="https://vercelbadge.vercel.app/api/arifintahu/dexplorer" alt="Vercel Deploy" />
-    </a>
-    <a href="https://github.com/arifintahu/dexplorer/graphs/contributors">
-      <img src="https://img.shields.io/github/contributors/arifintahu/dexplorer" alt="Contributors" />
-    </a>
-    <a href="https://github.com/arifintahu/dexplorer/stargazers">
-      <img src="https://img.shields.io/github/stars/arifintahu/dexplorer" alt="Stars" />
-    </a>
-    <a href="https://github.com/arifintahu/dexplorer/network/members">
-      <img src="https://img.shields.io/github/forks/arifintahu/dexplorer" alt="Forks" />
-    </a>
-  </p>
 </div>
 
 ## 📋 Table of Contents
@@ -123,7 +101,7 @@ Before running Dexplorer, ensure you have:
 
 ```bash
 # Clone the repository
-git clone https://github.com/arifintahu/dexplorer.git
+git clone https://github.com/skc951201
 
 # Navigate to project directory
 cd dexplorer
@@ -255,18 +233,6 @@ We welcome contributions from the community! Here's how you can help:
 - Add **JSDoc comments** for complex functions
 - Ensure **responsive design** for UI changes
 
-### Reporting Issues
-
-Found a bug? Have a feature request?
-
-1. Check existing [issues](https://github.com/arifintahu/dexplorer/issues)
-2. Create a new issue with detailed description
-3. Include steps to reproduce (for bugs)
-4. Add relevant labels
-
-### Community Requests
-- 💡 **Your Ideas**: [Suggest features](https://github.com/arifintahu/dexplorer/issues/new?template=feature_request.md)
-
 ## ❓ FAQ
 
 ### General Questions
@@ -304,14 +270,8 @@ copies or substantial portions of the Software.
 
 Thanks to all the amazing people who have contributed to this project:
 
-<div align="center">
-  <a href="https://github.com/arifintahu/dexplorer/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=arifintahu/dexplorer" alt="Contributors" />
-  </a>
-</div>
-
 ### Core Team
-- **[@arifintahu](https://github.com/arifintahu)** - Creator & Maintainer
+- **[@arifintahu](https://github.com/skc951201)** - Creator & Maintainer
 
 ### How to Become a Contributor
 1. Fork the repository
