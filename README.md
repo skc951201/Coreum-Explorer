@@ -1,291 +1,242 @@
-<div align="center">
-  <h1 align="center">🚀 Dexplorer</h1>
+# Coreum Explorer (Dexplorer)
 
-  <p align="center">
-    <strong>Disposable Cosmos-based Blockchain Explorer</strong>
-    <br />
-    A lightweight, real-time blockchain explorer for Cosmos SDK chains
-    <br />
-    <br />
-  </p>
+A modern, real-time blockchain explorer built with React and TypeScript for exploring Cosmos-based blockchains, specifically designed for Coreum and other Cosmos SDK chains.
 
-</div>
+![Dexplorer Dashboard](public/dexplorer1.png)
 
-## 📋 Table of Contents
+## 🌟 Features
 
-- [About](#about)
-- [Demo](#demo)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [FAQ](#faq)
-- [License](#license)
-- [Contributors](#contributors)
+### 📊 Real-time Dashboard
+- **Live Block Monitoring**: Real-time block updates with live streaming
+- **Network Statistics**: Current block height, active validators, transaction count, and block time
+- **Network Health**: Connection status, consensus metrics, and uptime monitoring
+- **Recent Activity**: Live feed of latest blocks and transactions
 
-## 🌟 About
+### 🔍 Blockchain Exploration
+- **Blocks**: Browse and search blocks with detailed information
+- **Transactions**: Real-time transaction feed with message type detection
+- **Validators**: Active validator list with voting power and commission rates
+- **Accounts**: Account details and transaction history
+- **Proposals**: Governance proposals with voting status and details
 
-**Dexplorer** is a disposable, lightweight blockchain explorer specifically designed for Cosmos-based blockchains. Unlike traditional explorers that require backend infrastructure and databases, Dexplorer operates entirely as a frontend application, connecting directly to any Cosmos SDK chain using only WebSocket RPC connections.
+### ⚙️ Network Parameters
+- **Mint Parameters**: Inflation rates, token supply, and minting rules
+- **Staking Parameters**: Unbonding periods, validator limits, and bond denominations
+- **Distribution Parameters**: Community tax, proposer rewards, and withdrawal settings
+- **Slashing Parameters**: Downtime penalties, double-signing penalties, and jail durations
+- **Governance Parameters**: Voting periods, deposit requirements, and quorum thresholds
 
-This makes it perfect for:
-- 🔧 **Development**: Quick exploration during chain development
-- 🧪 **Testing**: Instant setup for testnets and local chains
-- 📊 **Monitoring**: Real-time blockchain data visualization
-- 🚀 **Deployment**: Zero backend infrastructure required
+### 🎨 Modern UI/UX
+- **Dark/Light Theme**: Automatic theme switching with system preference detection
+- **Responsive Design**: Mobile-first design that works on all devices
+- **Interactive Components**: Hover effects, smooth transitions, and loading states
+- **Real-time Updates**: Live data streaming without page refreshes
 
-## 🎬 Demo
+## 🚀 Quick Start
 
-### Screenshots
+### Prerequisites
+- Node.js 18+ 
+- npm or pnpm
 
-#### 🏠 Home Dashboard
-![Dexplorer Home Dashboard](./public/dexplorer2.png)
-*Real-time blockchain explorer dashboard showing chain statistics, latest blocks, and transactions*
+### Installation
 
-#### 🔗 Connect to Blockchain
-![Connect to Blockchain](./public/dexplorer1.png)
-*Simple connection interface to connect to any Cosmos SDK RPC endpoint*
-
-### Live Demo
-
-
-*Connect to any Cosmos RPC endpoint and start exploring!*
-
-## ✨ Features
-
-- 🔗 **Universal Connectivity**: Connect to any Cosmos-based RPC endpoint
-- 📊 **Real-time Dashboard**: Monitor chain activity with live updates
-- 🔔 **Live Subscriptions**: Subscribe to latest blocks and transactions
-- 🔍 **Powerful Search**: Find blocks, transactions, and accounts instantly
-- 👥 **Validator Insights**: Browse active validators and their details
-- 🗳️ **Governance**: Explore proposals and voting results
-- ⚙️ **Chain Parameters**: View blockchain configuration and parameters
-- 📱 **Responsive Design**: Works seamlessly on desktop and mobile
-- 🎨 **Modern UI**: Clean, intuitive interface with dark/light themes
-- ⚡ **Zero Backend**: No database or server infrastructure needed
-
-## 🛠️ Tech Stack
-
-### Frontend
-- **React 18** - Modern React with hooks and concurrent features
-- **TypeScript** - Type-safe development
-- **Vite** - Lightning-fast build tool and dev server
-- **Tailwind CSS** - Utility-first CSS framework
-- **Zustand** - Lightweight state management
-- **React Router** - Client-side routing
-
-### Blockchain Integration
-- **CosmJS** - Cosmos SDK JavaScript library
-- **WebSocket RPC** - Real-time blockchain data
-- **Protobuf** - Message encoding/decoding
-
-### Development Tools
-- **ESLint** - Code linting
-- **Prettier** - Code formatting
-- **Vercel** - Deployment platform
-
-## 📋 Prerequisites
-
-Before running Dexplorer, ensure you have:
-
-- **Node.js** (v18.0.0 or higher)
-- **pnpm** (v8.0.0 or higher) - *Recommended package manager*
-- **Git** - For cloning the repository
-
-## 🚀 Installation
-
-### Quick Start
-
-```bash
-# Clone the repository
-git clone https://github.com/skc951201
-
-# Navigate to project directory
-cd dexplorer
-
-# Install dependencies
-pnpm install
-
-# Start development server
-pnpm dev
-```
-
-### Alternative Installation Methods
-
-#### Using npm
-```bash
-npm install
-npm run dev
-```
-
-#### Using yarn
-```bash
-yarn install
-yarn dev
-```
-
-### Production Build
-
-```bash
-# Build for production
-pnpm build
-
-# Preview production build
-pnpm preview
-```
-
-## 📖 Usage
-
-### Basic Usage
-
-1. **Start the Application**
+1. **Clone the repository**
    ```bash
+   git clone https://github.com/skc951201/Coreum-Explorer.git
+   cd Coreum-Explorer
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   pnpm install
+   ```
+
+3. **Start development server**
+   ```bash
+   npm run dev
+   # or
    pnpm dev
    ```
-   Open [http://localhost:5173](http://localhost:5173) in your browser
 
-2. **Connect to a Blockchain**
-   - Enter a Cosmos RPC endpoint (e.g., `https://rpc.cosmos.network:443`)
-   - Click "Connect" to establish connection
+4. **Open your browser**
+   Navigate to `http://localhost:5173`
 
-3. **Explore the Blockchain**
-   - View the dashboard for chain overview
-   - Search for specific blocks, transactions, or accounts
-   - Browse validators and governance proposals
+### Building for Production
 
-## 📁 Project Structure
-
+```bash
+npm run build
+# or
+pnpm build
 ```
-dexplorer/
-├── public/                 # Static assets
-├── src/
-│   ├── components/         # Reusable UI components
-│   │   ├── CodeBlock/      # Code syntax highlighting
-│   │   ├── Layout/         # App layout components
-│   │   └── ui/             # Basic UI components
-│   ├── encoding/           # Message encoding utilities
-│   │   ├── msg.ts          # Message type definitions
-│   │   └── proposal.ts     # Proposal encoding
-│   ├── hooks/              # Custom React hooks
-│   ├── pages/              # Page components
-│   │   ├── AccountDetail.tsx
-│   │   ├── BlockDetail.tsx
-│   │   ├── Dashboard.tsx
-│   │   ├── ProposalDetail.tsx
-│   │   └── TransactionDetail.tsx
-│   ├── store/              # State management
-│   ├── types/              # TypeScript type definitions
-│   ├── utils/              # Utility functions
-│   └── main.tsx            # Application entry point
-├── package.json            # Dependencies and scripts
-├── tailwind.config.js      # Tailwind CSS configuration
-├── tsconfig.json           # TypeScript configuration
-└── vite.config.ts          # Vite configuration
+
+The built files will be in the `dist` directory.
+
+## 🔧 Configuration
+
+### RPC Endpoints
+The explorer connects to Cosmos RPC endpoints via WebSocket. You can:
+
+1. **Use predefined chains**: Select from popular chains like Cosmos Hub and Osmosis
+2. **Add custom RPC**: Enter any Cosmos-compatible RPC endpoint
+3. **Auto-reconnection**: The app automatically reconnects to your last used endpoint
+
+### Supported Chains
+- **Coreum**: Primary target blockchain
+- **Cosmos Hub**: Full support for ATOM chain
+- **Osmosis**: DEX protocol exploration
+- **Any Cosmos SDK Chain**: Compatible with any Cosmos-based blockchain
+
+## 🏗️ Architecture
+
+### Tech Stack
+- **Frontend**: React 18 + TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS + Custom Theme System
+- **State Management**: Redux Toolkit + Zustand
+- **Blockchain**: CosmJS (Cosmos JavaScript SDK)
+- **UI Components**: Custom components with Framer Motion
+- **Icons**: Lucide React + React Icons
+
+### Project Structure
 ```
+src/
+├── components/          # Reusable UI components
+│   ├── Layout/         # App layout and navigation
+│   ├── ui/             # Basic UI components
+│   └── ...
+├── pages/              # Route-based page components
+│   ├── Home.tsx        # Dashboard
+│   ├── Blocks.tsx      # Block explorer
+│   ├── Transactions.tsx # Transaction explorer
+│   ├── Validators.tsx  # Validator list
+│   ├── Proposals.tsx   # Governance proposals
+│   └── Parameters.tsx  # Network parameters
+├── rpc/                # Blockchain communication
+│   ├── client/         # RPC client setup
+│   ├── abci/           # ABCI queries
+│   └── subscribe/      # WebSocket subscriptions
+├── store/              # State management
+│   ├── connectSlice.ts # Connection state
+│   ├── streamSlice.ts  # Real-time data
+│   └── paramsSlice.ts  # Network parameters
+├── theme/              # Theme system
+├── utils/              # Utility functions
+└── encoding/           # Message encoding/decoding
+```
+
+### Key Features Implementation
+
+#### Real-time Data Streaming
+- **WebSocket Connections**: Direct connection to Tendermint RPC
+- **Event Subscriptions**: New block and transaction events
+- **State Persistence**: Redux store with persistent data
+- **Auto-reconnection**: Automatic reconnection on connection loss
+
+#### Message Decoding
+- **Cosmos Types**: Full support for Cosmos SDK message types
+- **Transaction Parsing**: Automatic message type detection
+- **Event Processing**: Real-time event parsing and display
+
+#### Theme System
+- **Dynamic Theming**: Runtime theme switching
+- **CSS Variables**: Dynamic color system
+- **System Preference**: Automatic dark/light mode detection
+
+## 🔌 API Integration
+
+### RPC Methods Used
+- `status()` - Network status and latest block
+- `block()` - Block details by height
+- `tx()` - Transaction details by hash
+- `abci_query()` - Custom queries for validators, proposals, parameters
+- WebSocket subscriptions for real-time updates
+
+### Supported Queries
+- Validator information and voting power
+- Governance proposals and voting
+- Network parameters (mint, staking, distribution, slashing, governance)
+- Account balances and delegations
+
+## 🎨 Customization
+
+### Adding New Chains
+1. Add RPC endpoint to the chain list in `src/components/Connect/index.tsx`
+2. Update chain-specific configurations if needed
+3. Test with the new chain's RPC endpoint
+
+### Theming
+- Modify `src/theme/colors.ts` for color schemes
+- Update CSS variables in `src/theme/ThemeProvider.tsx`
+- Customize component styles in individual files
+
+### Adding New Features
+- Create new page components in `src/pages/`
+- Add routes in `src/App.tsx`
+- Implement RPC queries in `src/rpc/abci/`
+- Update navigation in `src/components/Layout/`
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+1. Connect your GitHub repository to Vercel
+2. Configure build settings:
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
+3. Deploy automatically on push to main branch
+
+### Other Platforms
+- **Netlify**: Use `npm run build` and deploy `dist` folder
+- **GitHub Pages**: Use GitHub Actions to build and deploy
+- **Docker**: Create Dockerfile for containerized deployment
 
 ## 🤝 Contributing
 
-We welcome contributions from the community! Here's how you can help:
+We welcome contributions! Please see our contributing guidelines:
 
-### Development Workflow
+1. **Fork the repository**
+2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
+3. **Commit your changes**: `git commit -m 'Add amazing feature'`
+4. **Push to the branch**: `git push origin feature/amazing-feature`
+5. **Open a Pull Request**
 
-1. **Fork the Repository**
-   ```bash
-   # Fork on GitHub, then clone your fork
-   git clone https://github.com/YOUR_USERNAME/dexplorer.git
-   ```
+### Development Guidelines
+- Follow TypeScript best practices
+- Use Prettier for code formatting
+- Write meaningful commit messages
+- Test your changes thoroughly
+- Update documentation as needed
 
-2. **Create a Feature Branch**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
+## 📝 License
 
-3. **Make Your Changes**
-   - Follow the existing code style
-   - Add tests for new features
-   - Update documentation as needed
+This project is licensed under the GNU General Public License v2.0 - see the [LICENSE](LICENSE) file for details.
 
-4. **Test Your Changes**
-   ```bash
-   pnpm test
-   pnpm build
-   ```
+## 🙏 Acknowledgments
 
-5. **Commit and Push**
-   ```bash
-   git commit -m 'Add amazing feature'
-   git push origin feature/amazing-feature
-   ```
+- **CosmJS**: For the excellent Cosmos JavaScript SDK
+- **React Team**: For the amazing React framework
+- **Tailwind CSS**: For the utility-first CSS framework
+- **Cosmos Community**: For the vibrant ecosystem and support
 
-6. **Create a Pull Request**
-   - Describe your changes clearly
-   - Link any related issues
-   - Wait for review and feedback
+## 📞 Support
 
-### Code Style Guidelines
+- **Issues**: [GitHub Issues](https://github.com/your-username/Coreum-Explorer/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/your-username/Coreum-Explorer/discussions)
+- **Documentation**: [Wiki](https://github.com/your-username/Coreum-Explorer/wiki)
 
-- Use **TypeScript** for all new code
-- Follow **ESLint** and **Prettier** configurations
-- Write **descriptive commit messages**
-- Add **JSDoc comments** for complex functions
-- Ensure **responsive design** for UI changes
+## 🔮 Roadmap
 
-## ❓ FAQ
-
-### General Questions
-
-**Q: What makes Dexplorer different from other blockchain explorers?**
-A: Dexplorer is frontend-only, requiring no backend infrastructure. It connects directly to RPC endpoints, making it perfect for development and testing environments.
-
-**Q: Can I use Dexplorer with my local blockchain?**
-A: Yes! Simply point it to your local RPC endpoint (usually `http://localhost:26657`).
-
-**Q: Is Dexplorer compatible with all Cosmos SDK chains?**
-A: Dexplorer works with any Cosmos SDK chain that exposes standard RPC endpoints.
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
-```
-MIT License
-
-Copyright (c) 2024 skc
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-```
-
-## 👥 Contributors
-
-Thanks to all the amazing people who have contributed to this project:
-
-### Core Team
-- **[@skc](https://github.com/skc951201)** - Creator & Maintainer
-
-### How to Become a Contributor
-1. Fork the repository
-2. Make meaningful contributions
-3. Submit pull requests
-4. Help with issues and discussions
-5. Spread the word about Dexplorer!
+- [ ] **Mobile App**: React Native version
+- [ ] **Advanced Analytics**: Charts and graphs for network analysis
+- [ ] **Multi-chain Support**: Support for multiple chains simultaneously
+- [ ] **Custom Themes**: User-defined color schemes
+- [ ] **Export Features**: Data export capabilities
+- [ ] **API Endpoints**: REST API for external integrations
+- [ ] **Notification System**: Real-time alerts and notifications
 
 ---
 
-<div align="center">
-  <p>
-    <strong>Made with ❤️ for the Cosmos ecosystem</strong>
-  </p>
-  <p>
-    <a href="#top">⬆️ Back to Top</a>
-  </p>
-</div>
+**Built with ❤️ for the Cosmos ecosystem**
+
+*Dexplorer - Explore the Cosmos, one block at a time.*
