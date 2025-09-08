@@ -50,7 +50,6 @@ This makes it perfect for:
 
 ### Live Demo
 
-🌐 **[Try Dexplorer Live](https://dexplorer.arifintahu.com)**
 
 *Connect to any Cosmos RPC endpoint and start exploring!*
 
@@ -253,7 +252,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2024 Arifin Tahu
+Copyright (c) 2024 skc
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -271,7 +270,7 @@ copies or substantial portions of the Software.
 Thanks to all the amazing people who have contributed to this project:
 
 ### Core Team
-- **[@arifintahu](https://github.com/skc951201)** - Creator & Maintainer
+- **[@skc](https://github.com/skc951201)** - Creator & Maintainer
 
 ### How to Become a Contributor
 1. Fork the repository
