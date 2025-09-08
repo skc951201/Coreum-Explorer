@@ -221,9 +221,9 @@ This project is licensed under the GNU General Public License v2.0 - see the [LI
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/your-username/Coreum-Explorer/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/Coreum-Explorer/discussions)
-- **Documentation**: [Wiki](https://github.com/your-username/Coreum-Explorer/wiki)
+- **Issues**: [GitHub Issues](https://github.com/skc951201/Coreum-Explorer/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/skc951201/Coreum-Explorer/discussions)
+- **Documentation**: [Wiki](https://github.com/skc951201/Coreum-Explorer/wiki)
 
 ## 🔮 Roadmap
 
